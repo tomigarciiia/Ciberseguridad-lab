@@ -1,0 +1,7 @@
+*.log
+*.tmp
+*.swp
+.env
+*id_rsa*
+*password*
+*secret*
